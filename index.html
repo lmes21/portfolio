@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio de Luis Miguel Esteve Salom, desarrollador frontend en Valencia. Estudiante de Bellas Artes en la UPV y CS50 Harvard. HTML, CSS, JavaScript, TypeScript y React. Busco prácticas de desarrollo frontend.">
+<meta name="theme-color" content="#05080d">
+<link rel="canonical" href="https://luismesteve.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luismesteve.vercel.app/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Luis Miguel Esteve — Desarrollador frontend">
+<meta property="og:description" content="Portfolio de desarrollador frontend en Valencia: React, TypeScript, Next.js y Supabase. Proyectos: Koto y Esbós.">
+<title>Luis Miguel Esteve — Desarrollador frontend</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script>document.documentElement.classList.add('anim');</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="stage">
+  <div class="stage-shader" aria-hidden="true"></div>
+  <div class="frame" id="frame">
+    <input class="menu-toggle" type="checkbox" id="menu" aria-label="Abrir menú">
+    <header class="nav">
+      <a class="brand" href="#home" aria-label="Luis Miguel Esteve — inicio">
+        <svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 5h6v18h7v6H4z" fill="currentColor"/><path d="M19 5h3.5l2.5 8 2.5-8H31v24h-4V15l-2 5-2-5v14h-4z" fill="currentColor"/></svg>
+        <span>Luis Miguel</span>
+      </a>
+      <nav class="links" aria-label="Navegación principal">
+        <a href="#sobre-mi" style="--i:0">Sobre mí</a>
+        <a href="#habilidades" style="--i:1">Habilidades</a>
+        <a href="#formacion" style="--i:2">Formación</a>
+        <a href="#proyectos" style="--i:3">Proyectos</a>
+      </nav>
+      <a href="#contacto" class="cta"><span>Contacto</span></a>
+      <label class="burger" for="menu" aria-label="Abrir menú">
+        <svg viewBox="0 0 17 12" aria-hidden="true"><path d="M1 2h15M1 10h15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </label>
+    </header>
+    <nav class="sheet" aria-label="Navegación móvil">
+      <div class="sheet-inner"><div class="sheet-panel">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacion">Formación</a>
+        <a href="#proyectos">Proyectos</a>
+        <a class="cta" href="#contacto"><span>Contacto</span></a>
+      </div></div>
+    </nav>
+
+    <!-- HOME -->
+    <main class="hero" id="home-view">
+      <h1 class="h1"><span>Luis Miguel</span><span>frontend dev</span></h1>
+      <div class="card" role="group" aria-label="Contacto">
+        <a class="ph" href="#contacto">Busco prácticas frontend. Escríbeme y hablamos de tu equipo...</a>
+        <div class="tools">
+          <div class="chips">
+            <a class="chip" href="#proyectos" style="--cw:88;--pl:12;--ig:4;--iw:13"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h5l2 2h9v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg><span>Proyectos</span></a>
+            <a class="chip" href="#habilidades" style="--cw:94;--pl:13;--ig:4;--iw:12.13"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m11 0 1.5 6.5L19 8l-6.5 1.5L11 16l-1.5-6.5L3 8l6.5-1.5L11 0zM4 12l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z"/></svg><span>Habilidades</span></a>
+            <a class="chip" href="https://github.com/lmes21" target="_blank" rel="noopener" style="--cw:80;--pl:12;--ig:4;--iw:13"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.4.5 0 5.9 0 12.5c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2.9-.3 1.9-.4 2.9-.4 1 0 2 .1 2.9.4 2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.7.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6C20.6 22.3 24 17.8 24 12.5 24 5.9 18.6.5 12 .5z"/></svg><span>GitHub</span></a>
+          </div>
+          <div class="right">
+            <span class="model"><svg viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="3.4" fill="#7ce38b"/></svg>Disponible</span>
+            <a class="attach" href="https://www.linkedin.com/in/luism-esteve/" target="_blank" rel="noopener" aria-label="LinkedIn de Luis Miguel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a>
+            <a class="send" href="#contacto" aria-label="Ir al formulario de contacto"><svg viewBox="0 0 14 17" aria-hidden="true"><path d="M6 17V4.1L1.5 8.6 0 7.1 7 0l7 7.1-1.5 1.5L8 4.1V17H6z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- SOBRE MÍ -->
+    <main class="features-view" id="sobre-mi-view" aria-label="Sobre mí" hidden>
+      <div class="features-heading">
+        <h1>Sobre<br>mí</h1>
+        <p>De la animación y las Bellas Artes al código, con ojo de artista.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-window wide" style="--order:0"><div class="feature-card about-wide">
+          <h2>Hola, soy Luis Miguel</h2>
+          <p>Vengo del arte y la animación: estudio Bellas Artes en la UPV y soy Técnico Superior en animación 2D/3D y videojuegos. Ahí aprendí a cuidar la composición, el color y el detalle, y con CS50 de Harvard di el salto a programar de verdad.</p>
+          <p>Hoy construyo interfaces con React y TypeScript. Mis últimos proyectos son Koto, un panel de bolsa con datos reales, y Esbós, una red social para estudiantes de Bellas Artes hecha con Next.js y Supabase, donde me he ocupado también de la seguridad, la privacidad y el multilingüismo.</p>
+          <p>Busco unas prácticas o un primer puesto como desarrollador frontend en Valencia, en un equipo donde pueda aprender mucho y aportar desde el principio.</p>
+          <a class="plan-button plan-primary" id="cv-download" href="cv-luis-miguel-esteve.pdf" download>Descargar CV (PDF)<span aria-hidden="true">↓</span></a>
+        </div></article>
+        <article class="feature-window" style="--order:1"><div class="feature-card">
+          <h2>De un vistazo</h2>
+          <ul class="about-facts">
+            <li><strong>Ubicación</strong>Valencia, España</li>
+            <li><strong>Busco</strong>Prácticas o primer puesto como desarrollador frontend</li>
+            <li><strong>Stack</strong>React · TypeScript · Tailwind · Next.js</li>
+            <li><strong>Idiomas</strong>Español y catalán nativos · Inglés B2</li>
+            <li><strong>Contacto</strong><a href="#contacto">Escríbeme</a></li>
+          </ul>
+        </div></article>
+      </div>
+    </main>
+
+    <!-- CONTACTO -->
+    <main class="features-view" id="contacto-view" aria-label="Contacto" hidden>
+      <div class="features-heading">
+        <h1>Hablemos</h1>
+        <p>Escríbeme aquí y el mensaje me llega directamente al correo.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-window wide" style="--order:0"><div class="feature-card about-wide">
+          <h2>Escríbeme</h2>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>Nombre<input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+            <label>Mensaje<textarea name="message" required minlength="10" maxlength="2000" aria-describedby="message-hint"></textarea></label>
+            <p class="form-hint" id="message-hint">Incluye un correo o un teléfono en el mensaje para que pueda responderte.</p>
+            <div class="hp" aria-hidden="true"><label>No rellenar<input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
+            <button class="plan-button plan-primary" type="submit" id="contact-submit">Enviar mensaje<span aria-hidden="true">↗</span></button>
+            <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div></article>
+        <article class="feature-window" style="--order:1"><div class="feature-card">
+          <h2>También puedes</h2>
+          <ul class="about-facts">
+            <li><strong>Correo</strong><a href="mailto:luism.esteve@gmail.com">luism.esteve@gmail.com</a></li>
+            <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/luism-esteve/" target="_blank" rel="noopener">linkedin.com/in/luism-esteve</a></li>
+            <li><strong>GitHub</strong><a href="https://github.com/lmes21" target="_blank" rel="noopener">github.com/lmes21</a></li>
+          </ul>
+        </div></article>
+      </div>
+    </main>
+
+    <!-- HABILIDADES (CV) -->
+    <main class="features-view" id="habilidades-view" aria-label="Habilidades" hidden>
+      <div class="features-heading">
+        <h1>Habilidades<br>técnicas</h1>
+        <p>Base sólida en frontend, con ojo de artista y fundamentos de CS50 Harvard.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-window" style="--order:0"><div class="feature-card">
+          <div class="feature-demo model-demo" aria-hidden="true"><span class="model-orb"></span><span>JS · TS · React</span><span>⌄</span></div>
+          <h2>Frontend</h2>
+          <ul class="cv-list"><li>HTML semántico y CSS (Flexbox, Grid)</li><li>JavaScript moderno (ES6+)</li><li>TypeScript y React</li><li>Tailwind CSS</li><li>Diseño responsive y accesible</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:1"><div class="feature-card">
+          <div class="feature-demo" aria-hidden="true"><span class="theme-swatch" style="--swatch:#3a5a8a"></span><span class="theme-swatch" style="--swatch:#6b9ad4"></span><span class="theme-swatch" style="--swatch:#a8c8e8"></span></div>
+          <h2>Herramientas</h2>
+          <ul class="cv-list"><li>Git / GitHub</li><li>Consumo de APIs REST (fetch)</li><li>Node.js, npm y Vite</li><li>Tests con Vitest</li><li>Despliegue en Vercel y Lighthouse</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:2"><div class="feature-card">
+          <div class="feature-demo" aria-hidden="true"><div class="mini-input"><span>Next.js · Supabase · Zod</span><span class="mini-send">↑</span></div></div>
+          <h2>Full stack</h2>
+          <ul class="cv-list"><li>Next.js (App Router)</li><li>Supabase: PostgreSQL, Auth y Storage</li><li>Seguridad: RLS y validación con Zod</li><li>Internacionalización (castellano y valenciano)</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:3"><div class="feature-card">
+          <div class="feature-demo figma-demo" aria-hidden="true"><div class="figma-symbol"><i></i><i></i><i></i><i></i><i></i></div><span class="demo-arrow">→</span><span class="code-symbol">&lt;/&gt;</span></div>
+          <h2>Diseño + código</h2>
+          <ul class="cv-list"><li>Del diseño al código fiel</li><li>Composición, color y tipografía (Bellas Artes)</li><li>Animación 2D/3D y shaders</li><li>Fundamentos: estructuras de datos y algoritmos</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:4"><div class="feature-card">
+          <div class="feature-demo langs-demo" aria-hidden="true">
+            <span class="lang-row"><span>Español</span><span>Nativo</span></span>
+            <span class="lang-row"><span>Catalán</span><span>Nativo</span></span>
+            <span class="lang-row"><span>Inglés</span><span>B2 · Cambridge</span></span>
+          </div>
+          <h2>Idiomas</h2>
+          <ul class="cv-list"><li>Español — Nativo</li><li>Catalán — Nativo</li><li>Inglés — B2 (First Certificate Cambridge English)</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:5"><div class="feature-card">
+          <h2>Otros conocimientos</h2>
+          <p>Java · C · Python · SQL · PostgreSQL · MySQL</p>
+        </div></article>
+      </div>
+    </main>
+
+    <!-- FORMACIÓN (CV) -->
+    <main class="features-view pricing-view" id="formacion-view" aria-label="Formación" hidden>
+      <div class="features-heading">
+        <h1>Formación<br>académica</h1>
+        <p>Bellas Artes, animación y videojuegos, más los cursos CS50 de Harvard.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="feature-window" style="--order:0"><div class="feature-card pricing-card">
+          <div class="plan-top"><h2>CS50 &amp; CS50 Python</h2></div>
+          <p class="plan-description">Introducción a la informática y programación en Python</p>
+          <div class="plan-price plan-price-text"><span>Harvard Online Course</span><span>· Valencia</span></div>
+          <div class="plan-meta">Febrero 2026</div>
+          <ul><li>Estructuras de datos</li><li>Algoritmos</li><li>Fundamentos de la programación</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:1"><div class="feature-card pricing-card pricing-featured">
+          <div class="plan-top"><h2>Bellas Artes</h2><span class="plan-badge">En curso</span></div>
+          <p class="plan-description">Grado en Bellas Artes, Universitat Politècnica de València</p>
+          <div class="plan-price plan-price-text"><span>UPV</span><span>· Valencia</span></div>
+          <div class="plan-meta">Junio 2026</div>
+          <ul><li>Formación artística y visual</li><li>Diseño y composición</li><li>Base para el detalle frontend</li><li>Proyecto final en curso</li></ul>
+        </div></article>
+        <article class="feature-window" style="--order:2"><div class="feature-card pricing-card">
+          <div class="plan-top"><h2>Técnico Superior</h2></div>
+          <p class="plan-description">Animación 2D/3D, videojuegos y entornos interactivos</p>
+          <div class="plan-price plan-price-text"><span>IES Font de Sant Lluís</span><span>· Valencia</span></div>
+          <div class="plan-meta">Mayo 2022</div>
+          <ul><li>Animación 2D y 3D</li><li>Programación interactiva orientada a objetos</li><li>Diseño de videojuegos</li></ul>
+        </div></article>
+      </div>
+    </main>
+
+    <!-- PROYECTOS (CV) -->
+    <main class="features-view pricing-view" id="proyectos-view" aria-label="Proyectos" hidden>
+      <div class="features-heading">
+        <h1>Cosas que<br>he construido</h1>
+        <p>Dos proyectos recientes, con demo en línea y código en GitHub.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="feature-window project-hero" style="--order:0"><div class="feature-card pricing-card pricing-featured">
+          <div class="plan-top"><h2>Esbós · Red social de Bellas Artes</h2><span class="plan-badge">Más reciente</span></div>
+          <p class="plan-description">Red social para estudiantes de Bellas Artes: publican proyectos en proceso, comentan y buscan colaboradores. En castellano y valenciano, con perfiles, feed con filtros y moderación básica.</p>
+          <div class="plan-price plan-price-text"><span>Full stack</span><span>· Next.js + Supabase</span></div>
+          <div class="plan-meta">Diciembre 2026</div>
+          <div class="plan-actions">
+            <a class="plan-button plan-primary" href="https://esbos-three.vercel.app/" target="_blank" rel="noopener">Ver demo<span aria-hidden="true">↗</span></a>
+            <a class="plan-button" href="https://github.com/lmes21/esbos" target="_blank" rel="noopener">Código<span aria-hidden="true">↗</span></a>
+          </div>
+          <ul><li>Registro con confirmación por correo, perfiles y subida de imágenes reducidas en el navegador, sin metadatos</li><li>Seguridad por filas (RLS) en cada tabla: nadie puede modificar datos ajenos</li><li>Avisos legales, reportar contenido, borrado de cuenta y límites contra el spam</li><li>Castellano y valenciano con next-intl; cabeceras de seguridad con nota A</li></ul>
+        </div></article>
+        <article class="feature-window project-hero" style="--order:1"><div class="feature-card pricing-card">
+          <div class="plan-top"><h2>Koto · Panel de bolsa</h2><span class="plan-badge">Destacado</span></div>
+          <p class="plan-description">Panel de acciones con modo demo o datos reales de Tiingo. Arquitectura por proveedores, caché para respetar el límite de la API y cabeceras de seguridad con nota A+.</p>
+          <div class="plan-price plan-price-text"><span>Frontend</span><span>· React + TypeScript</span></div>
+          <div class="plan-meta">Diciembre 2026</div>
+          <div class="plan-actions">
+            <a class="plan-button plan-primary" href="https://koto-ebon.vercel.app/" target="_blank" rel="noopener">Ver demo<span aria-hidden="true">↗</span></a>
+            <a class="plan-button" href="https://github.com/lmes21/koto" target="_blank" rel="noopener">Código<span aria-hidden="true">↗</span></a>
+          </div>
+          <ul><li>Búsqueda con debounce, filtros, paginación y lista de seguimiento</li><li>Datos reales con proxy propio: el token es del visitante y no hay claves en el código</li><li>Caché en sessionStorage para cuidar el límite de la API</li><li>Tests con Vitest y Lighthouse 100/100/100/100</li></ul>
+        </div></article>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="proof" id="proof">
+      <p>Tecnologías con las que trabajo</p>
+      <div class="logos">
+        <svg class="logo-js" viewBox="0 0 112 30" role="img" aria-label="JavaScript" style="--i:0"><text x="0" y="23" font-family="Arial,sans-serif" font-size="24" letter-spacing="-.5" fill="currentColor">JavaScript</text></svg>
+        <svg class="logo-ts" viewBox="0 0 112 30" role="img" aria-label="TypeScript" style="--i:1"><text x="0" y="23" font-family="Arial,sans-serif" font-size="24" letter-spacing="-.5" fill="currentColor">TypeScript</text></svg>
+        <svg class="logo-react" viewBox="0 0 66 30" role="img" aria-label="React" style="--i:2"><text x="0" y="23" font-family="Arial,sans-serif" font-size="24" letter-spacing="-.5" fill="currentColor">React</text></svg>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./assets/vendor/three.module.min.js"
+  }
+}
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
